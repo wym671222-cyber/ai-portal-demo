@@ -1,0 +1,17 @@
+# AI 协会工作门户 · AI Community Project Tracker
+
+> 为企业 AI 兴趣小组整理试点方向、风险和验证指标，提供一页纸计划、成果卡与可导出台账。AI community governance · use case tracker
+
+## Documentation
+
+- [README](https://github.com/wym671222-cyber/ai-portal-demo/blob/main/README.md)
+- [Agent guide](https://github.com/wym671222-cyber/ai-portal-demo/blob/main/AGENTS.md)
+- [Project metadata](https://github.com/wym671222-cyber/ai-portal-demo/blob/main/project.json)
+- [Live app](https://wym671222-cyber.github.io/ai-portal-demo/)
+
+## Entry points
+
+- [index.html](https://github.com/wym671222-cyber/ai-portal-demo/blob/main/index.html) 门户导航、治理清单与交互台账入口
+- [resources/plan.html](https://github.com/wym671222-cyber/ai-portal-demo/blob/main/resources/plan.html) 一页纸 AI 探索计划，包含权限、人工复核、效果衡量和退出条件
+- [resources/result.html](https://github.com/wym671222-cyber/ai-portal-demo/blob/main/resources/result.html) AI 应用成果卡，包含证据、失败情况和可复用范围
+- [resources/governance.html](https://github.com/wym671222-cyber/ai-portal-demo/blob/main/resources/governance.html) 学习交流组织的运行建议与职责示例
