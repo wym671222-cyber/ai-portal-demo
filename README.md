@@ -1,33 +1,37 @@
-[![AI 协会工作门户 · AI Community Project Tracker](ross-guide/cover.svg)](https://wym671222-cyber.github.io/ai-portal-demo/)
+# [![AI 协会工作门户 · AI Community Project Tracker · 查看试点台账和模板](ross-guide/cover.svg)](https://aiross.wang/apps/ai-portal/)
 
-# AI 协会工作门户 · AI Community Project Tracker
+**[查看试点台账和模板 ↗](https://aiross.wang/apps/ai-portal/)** · [个人主页](https://aiross.wang/projects/ai-association) · [GitHub 版](https://wym671222-cyber.github.io/ai-portal-demo/)
 
-**[在线体验 ↗](https://wym671222-cyber.github.io/ai-portal-demo/)**　·　[使用示例](#使用示例)　·　[Agent 指南](AGENTS.md)　·　[全部探索](https://wym671222-cyber.github.io/ross-explorations/)
+「把培训资料做成知识库」听起来很实用。可等同事问起，怎么证明找答案真的更快、答得也准？我把这件事放进了 AI 协会的示例台账，你可以跟着填一份试点计划，再用成果卡记录哪些问题仍然答错。
 
-团队收集了一批 AI 点子，接下来要决定谁来试、怎么验证、什么时候复盘。工作门户把治理清单、项目台账和空白模板放在一起，便于组织者从一个具体痛点写出试点计划，再记录实际效果和限制。
+[![AI 协会工作门户界面全览](ross-guide/overview.png)](https://aiross.wang/apps/ai-portal/)
 
-[![AI 协会工作门户界面全览](ross-guide/overview.png)](https://wym671222-cyber.github.io/ai-portal-demo/)
+左表「需求孵化」一行列出三份交付物，分别是一页纸探索计划、应用原型和成果卡。右表第六章说明一个想法怎样从提出需求走到复盘。
 
-在「工作总览」对照两张表。左侧的制度执行清单列出每件事要做什么、交付什么，右侧的章程结构说明它属于哪一类规则。
+## 给「培训资料知识库」设计一次小测试
 
-## 适合做什么
+1. 在[工作门户](https://aiross.wang/apps/ai-portal/)点「查看探索台账」，搜索「培训资料」，打开「培训资料知识库」。
+2. 在「方向详情」里找出业务痛点、人工复核人和验证指标。这个例子要同时比较准确性与耗时。
+3. 到「资料中心」打开[一页纸 AI 探索计划](https://aiross.wang/apps/ai-portal/resources/plan.html)，打印或另存模板。挑几道常见问题，写下可用资料、答案依据和复核办法。
+4. 让两组人分别用原来的方法和知识库回答同一组问题，记录耗时和答错的题。复盘时用 AI 应用成果卡保留失败样例。
 
-| 如果你想 | 可以这样用 |
+[![AI 协会工作门户 · 给「培训资料知识库」设计一次小测试](ross-guide/detail.png)](https://aiross.wang/apps/ai-portal/)
+
+右侧的「中风险」「优先级高」和「OA 候选待评估」可以同时出现。优先试验、安排复核和决定是否接入业务系统，是三件需要分别判断的事。
+
+> 给每道题留一栏「原文依据」。即使知识库几秒钟就给出了答案，复核人也能回到那一页，判断它有没有漏掉关键条件。
+
+## 还能怎样用
+
+| 想解决的问题 | 可以从这里开始 |
 | --- | --- |
-| 筹建 AI 兴趣小组 | 从工作总览和运行建议中选取适合团队的角色分工、活动节奏和成果审核办法。 |
-| 筛选值得试点的场景 | 按申报单位、风险等级、优先级和状态缩小范围，展开单项查看痛点、支持需求与验证方法。 |
-| 交接试点材料 | 打印一页纸计划和成果卡，导出 Excel 供讨论，或下载 JSON 备份后再导入。 |
+| 给兴趣小组分工 | 从「工作总览」的制度执行清单找一项活动，对照章程确定由谁组织、会后留下什么。 |
+| 在多个提案里选试点 | 按风险等级、优先级和状态筛选，点开详情，看看谁来复核、缺哪些支持。 |
+| 把试验交给下一位同事 | 用成果卡写下适用范围和失败情形，导出 Excel 供讨论，下载 JSON 备份以便换设备导入。 |
 
-## 使用示例
+### 只筛出一个场景，JSON 备份里为什么有六个？
 
-1. 点「查看探索台账」，在搜索框输入“培训资料”。默认样本会筛出「培训资料知识库」。
-2. 阅读「方向详情」，从“课程经验难以复用”这个痛点找到人工复核人，再查看用于比较准确性与耗时的验证指标。
-3. 在「资料中心」打开一页纸探索计划，把输入资料、预期输出、复核方法和退出条件分别写清楚。
-4. 返回「探索台账」，用「导出Excel」保存工作表，或用「JSON备份」保留完整台账。
-
-![AI 协会工作门户操作示例](ross-guide/detail.png)
-
-筛选后列表只显示 1 个场景，右边保留风险、优先级和验证指标。此时下载的 JSON 仍包含默认台账的全部 6 个场景。
+搜索只改变屏幕上显示的行。默认台账有 6 个场景，JSON 会备份整份台账。分享前请先核对文件内容。
 
 ## 使用范围
 
@@ -35,9 +39,11 @@
 
 ## 本地预览
 
-下载本仓库并在仓库根目录执行以下命令，用浏览器打开 [本地预览](http://127.0.0.1:8080/ai-portal-demo/)。
+在 macOS 或 Linux 上准备 Git 和 Python 3，复制下面整段命令，即可预览仓库里的静态页面。启动后打开 [本地预览](http://127.0.0.1:8080/ai-portal-demo/)，按 `Ctrl+C` 停止。
 
 ```sh
+git clone --depth 1 https://github.com/wym671222-cyber/ai-portal-demo.git
+cd ai-portal-demo
 site=$(mktemp -d)
 ln -s "$PWD/." "$site/ai-portal-demo"
 python3 -m http.server 8080 --bind 127.0.0.1 --directory "$site"
@@ -52,7 +58,7 @@ python3 -m http.server 8080 --bind 127.0.0.1 --directory "$site"
 - [resources/result.html](./resources/result.html)　AI 应用成果卡，包含证据、失败情况和可复用范围
 - [resources/governance.html](./resources/governance.html)　学习交流组织的运行建议与职责示例
 
-可检索的任务包括 「企业 AI 兴趣协会 章程 活动运行模板」、「AI 试点台账 风险分级 一页纸探索计划 成果卡」。
+可检索的任务包括「企业 AI 兴趣协会 章程 活动运行模板」、「AI 试点台账 风险分级 一页纸探索计划 成果卡」。
 
 AI community governance playbook · AI use case register risk assessment Excel export
 
@@ -61,3 +67,5 @@ AI community governance playbook · AI use case register risk assessment Excel e
 ## 来源与许可
 
 AI战略小咨询（Ross Wang）整理的 AI 兴趣协会治理方法与示例台账。
+
+**[打开「AI 协会工作门户」↗](https://aiross.wang/apps/ai-portal/)**　·　[个人主页](https://aiross.wang/projects/ai-association)　·　[全部探索](https://wym671222-cyber.github.io/ross-explorations/)

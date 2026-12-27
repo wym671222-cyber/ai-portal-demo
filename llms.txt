@@ -7,7 +7,10 @@
 - [README](https://github.com/wym671222-cyber/ai-portal-demo/blob/main/README.md)
 - [Agent guide](https://github.com/wym671222-cyber/ai-portal-demo/blob/main/AGENTS.md)
 - [Project metadata](https://github.com/wym671222-cyber/ai-portal-demo/blob/main/project.json)
-- [Live app](https://wym671222-cyber.github.io/ai-portal-demo/)
+- [Project on aiross.wang](https://aiross.wang/projects/ai-association)
+- [Live app](https://aiross.wang/apps/ai-portal/)
+- [Example](https://aiross.wang/apps/ai-portal/resources/plan.html)
+- [GitHub Pages](https://wym671222-cyber.github.io/ai-portal-demo/)
 
 ## Entry points
 
