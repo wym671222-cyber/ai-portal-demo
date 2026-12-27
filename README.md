@@ -1,6 +1,6 @@
-# [![AI 协会工作门户 · AI Community Project Tracker · 查看试点台账和模板](ross-guide/cover.svg)](https://aiross.wang/apps/ai-portal/)
+# [![AI 协会工作门户 · AI Community Project Tracker · 查看试点台账](ross-guide/cover.svg)](https://aiross.wang/apps/ai-portal/)
 
-**[查看试点台账和模板 ↗](https://aiross.wang/apps/ai-portal/)** · [个人主页](https://aiross.wang/projects/ai-association) · [GitHub 版](https://wym671222-cyber.github.io/ai-portal-demo/)
+**[查看试点台账 ↗](https://aiross.wang/apps/ai-portal/)** · [个人主页](https://aiross.wang/projects/ai-association) · [GitHub 版](https://wym671222-cyber.github.io/ai-portal-demo/)
 
 「把培训资料做成知识库」听起来很实用。可等同事问起，怎么证明找答案真的更快、答得也准？我把这件事放进了 AI 协会的示例台账，你可以跟着填一份试点计划，再用成果卡记录哪些问题仍然答错。
 
